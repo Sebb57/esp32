@@ -1,0 +1,6 @@
+esp-idf/
+build/          
+.cache/         
+CMakeLists.txt  
+sdkconfig       
+sdkconfig.old
